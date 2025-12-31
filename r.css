@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a855f7, #6366f1);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 95%;
+    height: 90%;
+    background: white;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 260px 1fr 260px;
+    overflow: hidden;
+}
+
+
+.sidebar {
+    padding: 20px;
+    border-right: 1px solid #eee;
+}
+
+.sidebar input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin: 15px 0;
+}
+
+.chat {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.chat img {
+    border-radius: 50%;
+}
+
+.chat.active {
+    background: #ede9fe;
+}
+
+
+.chat-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.messages {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.msg {
+    max-width: 70%;
+    padding: 12px 18px;
+    border-radius: 18px;
+}
+
+.sent {
+    background: #6366f1;
+    color: white;
+    align-self: flex-end;
+}
+
+.received {
+    background: #f1f1f1;
+}
+
+
+.rightbar {
+    padding: 20px;
+    border-left: 1px solid #eee;
+}
+
+.rightbar h3 {
+    margin: 15px 0;
+}
+
+.suggest {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.suggest button {
+    background: #6366f1;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
